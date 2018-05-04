@@ -1,3 +1,19 @@
+# Quick Start
+
+After [installing git][git-install-ref],
+``` bash
+cd $HOME
+git clone https://github.com/jam31118/rigged-qprop.git
+
+export QPROP_HOME=$HOME/rigged-qprop
+export QPROP_DEP_HOME=$HOME/dep
+
+bash $QPROP_HOME/prereq/install.sh
+cd $QPROP_HOME/src/main && make
+```
+
+Instructions below are a bit more detailed explanation with examples.
+
 # Assumption
 You are using one of the Unix / Linux systems.
 
@@ -10,7 +26,7 @@ We will use `git` to do so.
 If you don't have `git`, first install it.
 
 Useful installation guide can be found at 
-[git website](https://git-scm.com/download/linux)
+[git website][git-install-ref]
 
 ## Clone source code
 First, select directory in which the source code of `rigged-qprop` will be downloaded.
@@ -72,27 +88,33 @@ an automatic installation of those dependencies is available, if you want, by en
 bash $QPROP_HOME/prereq/install.sh
 ```
 
-Either you
-if you have installed dependencies separately, 
 the directory tree pointed by $QPROP_DEP_HOME should be like the following:
 
+``` bash
 $QPROP_DEP_HOME/
   boost_1_65_1/
   gsl-2.4/
   openmpi-1.10.7/
+```
+
 where subdirectories are intallation directory of each dependency.
 
 For example, the directory tree of gsl-2.4/ for GSL library, should be:
 
+``` bash
 $QPROP_DEP_HOME/
   gsl-2.4/
     bin/
     include/
     lib/
     share/
+```
 
 # Compiling Main Program
 ``` bash
 cd $QPROP_HOME/src/main
 make
 ```
+
+
+[git-install-ref]: https://git-scm.com/download/linux
