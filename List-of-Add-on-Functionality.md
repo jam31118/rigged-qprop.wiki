@@ -10,3 +10,8 @@ Use `initial-n` parameter in `initial.param` to specify a principle quantum numb
 ### Generic vector potential systhesis without changing source code and associated compilation, purely controlled by parameters
 
 - present examples
+
+### (Other added parameters)
+
+### (bug-fixes)
+
