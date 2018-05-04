@@ -14,6 +14,8 @@ Hope it works.
 
 [[Run Simulation]]
 
+[[Visualization]]
+
 [[List of Add on Functionality]]
 
 
