@@ -1,0 +1,98 @@
+# Assumption
+You are using one of the Unix / Linux systems.
+
+# Get Source Code
+
+## Install `git`
+The source code can be downloaded (cloned) from GitHub.
+
+We will use `git` to do so.
+If you don't have `git`, first install it.
+
+Useful installation guide can be found at 
+[git website](https://git-scm.com/download/linux)
+
+## Clone source code
+First, select directory in which the source code of `rigged-qprop` will be downloaded.
+
+As an example, I will choose `/home/user/` as the directory.
+
+In order to download the source code in the chosen directory,
+
+enter the following command on your favorite terminal:
+
+``` shell
+cd /home/user
+git clone https://github.com/jam31118/rigged-qprop.git
+```
+
+Then, your current directory should be the one you have chosen, like `/home/user/`, 
+
+and a directory called `rigged-qprop` should appear in your directory.
+
+You can check this by entering `ls` 
+to list the contents of current directory, `/home/user/`.
+
+# Set Environment Variables
+You need to set two environment variables,
+and it can be done like the following:
+
+``` shell
+export QPROP_HOME=/path/to/home/directory/of/cloned/repository
+export QPROP_DEP_HOME=/path/in/which/dependencies/are/intalled
+```
+
+For example, since I cloned the source code into my favorite directory `/home/user/` 
+during I was [getting source code](#clone-source-code)
+
+my source code's directory is `/home/user/rigged-qprop`
+
+Thus, my `$QPROP_HOME` variable should be set by:
+``` shell
+export QPROP_HOME=/home/user/rigged-qprop
+```
+
+For `$QPROP_DEP_HOME`, on the other hand, 
+you can select a directory wherever you like as far as you can.
+
+For example, I will set it like this:
+``` shell
+export QPROP_DEP_HOME=/home/user/dep
+```
+
+
+# Install Dependency
+QPROP requires several other libraries to work properly.
+
+Although you can install them one-by-one in a customized path,
+
+an automatic installation of those dependencies is available, if you want, by entering:
+
+``` shell
+bash $QPROP_HOME/prereq/install.sh
+```
+
+Either you
+if you have installed dependencies separately, 
+the directory tree pointed by $QPROP_DEP_HOME should be like the following:
+
+$QPROP_DEP_HOME/
+  boost_1_65_1/
+  gsl-2.4/
+  openmpi-1.10.7/
+where subdirectories are intallation directory of each dependency.
+
+For example, the directory tree of gsl-2.4/ for GSL library, should be:
+
+$QPROP_DEP_HOME/
+  gsl-2.4/
+    bin/
+    include/
+    lib/
+    share/
+
+# Compiling Main Program
+``` bash
+cd $QPROP_HOME/src/main
+make
+```
