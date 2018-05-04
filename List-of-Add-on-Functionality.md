@@ -11,7 +11,10 @@ Use `initial-n` parameter in `initial.param` to specify a principle quantum numb
 
 - present examples
 
-## (Other added parameters)
+## Automatic search for effective potential parameter
+(explanation on `find_zero.py` script etc.)
+
+## (Explain Other added parameters)
 
 ## (bug-fixes)
 - MPI - k - values
