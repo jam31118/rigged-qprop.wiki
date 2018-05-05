@@ -12,6 +12,16 @@ bash $QPROP_HOME/prereq/install.sh
 cd $QPROP_HOME/src/main && make
 ```
 
+In order to automatically set environment variables whenever you log in,
+
+you might want to add something in a shell init file.
+
+For example, the following may work for bash user:
+``` shell
+echo "export QPROP_HOME=$HOME/rigged-qprop" >> ~/.bashrc
+echo "export QPROP_DEP_DIR=$QPROP_HOME" >> ~/.bashrc
+```
+
 Instructions below are a bit more detailed explanation with examples.
 
 # Assumption
