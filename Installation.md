@@ -6,7 +6,7 @@ cd $HOME
 git clone https://github.com/jam31118/rigged-qprop.git
 
 export QPROP_HOME=$HOME/rigged-qprop
-export QPROP_DEP_HOME=$HOME/dep
+export QPROP_DEP_DIR=$HOME/dep
 
 bash $QPROP_HOME/prereq/install.sh
 cd $QPROP_HOME/src/main && make
@@ -55,7 +55,7 @@ and it can be done like the following:
 
 ``` shell
 export QPROP_HOME=/path/to/home/directory/of/cloned/repository
-export QPROP_DEP_HOME=/path/in/which/dependencies/are/intalled
+export QPROP_DEP_DIR=/path/in/which/dependencies/are/intalled
 ```
 
 For example, since I cloned the source code into my favorite directory `/home/user/` 
@@ -68,12 +68,12 @@ Thus, my `$QPROP_HOME` variable should be set by:
 export QPROP_HOME=/home/user/rigged-qprop
 ```
 
-For `$QPROP_DEP_HOME`, on the other hand, 
+For `$QPROP_DEP_DIR`, on the other hand, 
 you can select a directory wherever you like as far as you can.
 
 For example, I will set it like this:
 ``` shell
-export QPROP_DEP_HOME=/home/user/dep
+export QPROP_DEP_DIR=/home/user/dep
 ```
 
 
@@ -88,10 +88,10 @@ an automatic installation of those dependencies is available, if you want, by en
 bash $QPROP_HOME/prereq/install.sh
 ```
 
-the directory tree pointed by $QPROP_DEP_HOME should be like the following:
+the directory tree pointed by $QPROP_DEP_DIRshould be like the following:
 
 ``` bash
-$QPROP_DEP_HOME/
+$QPROP_DEP_DIR/
   boost_1_65_1/
   gsl-2.4/
   openmpi-1.10.7/
@@ -102,7 +102,7 @@ where subdirectories are intallation directory of each dependency.
 For example, the directory tree of gsl-2.4/ for GSL library, should be:
 
 ``` bash
-$QPROP_DEP_HOME/
+$QPROP_DEP_DIR/
   gsl-2.4/
     bin/
     include/
