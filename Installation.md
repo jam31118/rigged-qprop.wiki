@@ -88,22 +88,22 @@ an automatic installation of those dependencies is available, if you want, by en
 bash $QPROP_HOME/prereq/install.sh
 ```
 
-the directory tree pointed by $QPROP_DEP_DIRshould be like the following:
+the directory tree pointed by `$QPROP_DEP_DIR` should be like the following:
 
 ``` bash
 $QPROP_DEP_DIR/
-  boost_1_65_1/
-  gsl-2.4/
-  openmpi-1.10.7/
+  boost/
+  gsl/
+  openmpi/
 ```
 
 where subdirectories are intallation directory of each dependency.
 
-For example, the directory tree of gsl-2.4/ for GSL library, should be:
+For example, the directory tree of `gsl/` for GSL library, should be:
 
 ``` bash
 $QPROP_DEP_DIR/
-  gsl-2.4/
+  gsl/
     bin/
     include/
     lib/
