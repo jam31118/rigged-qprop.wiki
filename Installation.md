@@ -64,7 +64,7 @@ You need to set two environment variables,
 and it can be done like the following:
 
 ``` shell
-export QPROP_HOME=/path/to/home/directory/of/cloned/repository
+export QPROP_HOME=/path/to/root/directory/of/cloned/repository
 export QPROP_DEP_DIR=/path/in/which/dependencies/are/intalled
 ```
 
@@ -126,5 +126,26 @@ cd $QPROP_HOME/src/main
 make
 ```
 
+# Troubleshooting
+## library file not found
+During [compiling main program](#compiling-main-program), 
+
+when error something like `... *.so, not found ...` appears
+
+e.g. 
+``` shell
+... libmpi.so, not found ...
+...
+$QPROP_DEP_DIR/openmpi//lib/libmpi.so: undefined reference to `orte_state_base_framework'
+collect2: error: ld returned 1 exit status
+...
+```
+
+then,
+``` shell
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$QPROP_DEP_DIR/openmpi/lib
+```
+
+and try [compilation](#compiling-main-program) again.
 
 [git-install-ref]: https://git-scm.com/download/linux
