@@ -1,6 +1,6 @@
 # Quick Start
 
-After [installing git][git-install-ref],
+After [installing git][git-install-ref] and [build tools](#install-build-tools),
 ``` bash
 cd $HOME
 git clone https://github.com/jam31118/rigged-qprop.git
@@ -26,6 +26,18 @@ Instructions below are a bit more detailed explanation with examples.
 
 # Assumption
 You are using one of the Unix / Linux systems.
+
+# Install build tools
+If you use Debian / Ubuntu Linux,
+``` shell
+sudo apt update
+sudo apt install gcc g++ autoconf make
+```
+Of course, equivalent commands are available for other Linux distribution.
+
+If you don't have super user right, so that you cannot `sudo` command, 
+
+ask system admistrator on this or consider building from source for each build tool.
 
 # Get Source Code
 
