@@ -98,6 +98,9 @@ For example, I will set it like this:
 export QPROP_DEP_DIR=/home/user/dep
 ```
 
+Also, in order to prevent error during compile time and/or run time,
+
+it is recommended to [set `$LD_LIBRARY_PATH` environment variable](#library_file-not-found).
 
 # Install Dependency
 QPROP requires several other libraries to work properly.
@@ -139,8 +142,9 @@ make
 ```
 
 # Troubleshooting
-## library file not found
-During [compiling main program](#compiling-main-program), 
+## <a name="library_file-not-found"></a>library file not found
+During [compiling](#compiling-main-program)
+and/or [[running main program|run-simulation]],
 
 when error something like `... *.so, not found ...` appears
 
@@ -153,11 +157,12 @@ collect2: error: ld returned 1 exit status
 ...
 ```
 
-then,
+then, try setting `$LD_LIBRARY_PATH` as follows
 ``` shell
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$QPROP_DEP_DIR/openmpi/lib
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$QPROP_DEP_DIR/gsl/lib
 ```
 
-and try [compilation](#compiling-main-program) again.
+and [compiling](#compiling-main-program) again.
 
 [git-install-ref]: https://git-scm.com/download/linux
