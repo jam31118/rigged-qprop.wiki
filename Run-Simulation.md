@@ -38,6 +38,7 @@ In order to use extended functionality added in `rigged-qprop`,
 you can consult with [[List of Add on Functionality]] page for 
 description of those functions and their usage.
 
+More detailed descriptions for determining each parameter, refer to '[[Configure each calculation parameters]]'
 
 [qprop-2.0-manu-arxiv]: https://arxiv.org/abs/1603.05529
 [qprop-2.0-manu]: https://www.sciencedirect.com/science/article/pii/S0010465516301801
