@@ -32,8 +32,8 @@ The wavefunction at each step is saved at the end. However, saved file format fo
 
 The range of timestep to be propagated per run can be controlled by following parameters:
 ``` shell
-start-time-index   # index of first timestep 
-num-time-index   # number of timesteps to be propagated at this run
+start-time-index long VALUE   # index of first timestep 
+num-time-index long VALUE   # number of timesteps to be propagated at this run
 ```
 and these parameters should reside in `parameter.param` file.
 
