@@ -12,3 +12,20 @@ but this behavior can also changes as some other parameters changes thus checkin
 once you find a proper ell-grid-size for a certain intensity value
 
 other ell for other intensity values can may be determined by linearly (not sq. or in other way) extrapolating with some proper slope.
+
+### High intensity requires relatively large number of `ell-grid-size`
+It is because ..
+
+simple analogy .. higher energy states have more nodes in wavefunction in position space. spherical harmonics with lower angular quantum number doesn't have much nodes, thus cannot span the wavefunction accurately. -> This argument needs to be verified.
+
+(derivation -- present formula of unbound energy eigenstates and calculate the spectrum of spherical harmonics to span the energy eigenstate -- conjecture: higher energy eigenstates tends to have spectrum with higher angular quantum number)
+
+### Finding `ell-grid-size` for high intensity for elliptical case
+Finding `ell-grid-size` requires several calculations with different parameters such as `ell-grid-size`.
+However, since the calculation for elliptical case is expensive, it is time-consuming to find it.
+In this case, using linear case with same intensity may boost the procedure.
+Estimating `ell-grid-size` in linear case and find tune in  elliptical cases can reduce the overall time.
+
+
+
+
