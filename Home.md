@@ -17,5 +17,12 @@ Hope it works.
 
 [[List of Add on Functionality]]
 
+[[Configure-each-calculation-parameters]]
+
+[[Examples]]
+
+[[misc.]]
+
+[[Parameter API|(dev) Parameter Dictionary]]
 
 [qprop-website]: http://qprop.de
