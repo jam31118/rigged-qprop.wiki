@@ -28,4 +28,8 @@ Estimating `ell-grid-size` in linear case and find tune in  elliptical cases can
 
 
 
+### Grid points beyond `R-tsurff`
+Especially for strong field, the absorbing potential (the imaginary potential), shouldn't absorb the state function during the field is on. Thus, checking convergence of photoelectric spectra with respect to the number of grid points beyond `R-tsurff` and before the imaginary potential starts is crucial.
+
+
 
