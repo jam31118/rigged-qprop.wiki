@@ -7,7 +7,6 @@ then, it may be thought as ..
 
 but this behavior can also changes as some other parameters changes thus checking this ell-spectrum for several combination of other parameters should also be checked.
 
-()
 
 once you find a proper ell-grid-size for a certain intensity value
 
@@ -26,10 +25,11 @@ However, since the calculation for elliptical case is expensive, it is time-cons
 In this case, using linear case with same intensity may boost the procedure.
 Estimating `ell-grid-size` in linear case and find tune in  elliptical cases can reduce the overall time.
 
-
+(Add examples)
 
 ### Grid points beyond `R-tsurff`
 Especially for strong field, the absorbing potential (the imaginary potential), shouldn't absorb the state function during the field is on. Thus, checking convergence of photoelectric spectra with respect to the number of grid points beyond `R-tsurff` and before the imaginary potential starts is crucial.
 
+(Add examples)
 
 
