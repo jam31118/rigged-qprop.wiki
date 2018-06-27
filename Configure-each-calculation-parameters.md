@@ -33,3 +33,17 @@ Especially for strong field, the absorbing potential (the imaginary potential), 
 (Add examples)
 
 
+### Setting proper `pot-cutoff`
+For states with high principle quantum number, larger `pot-cutoff` is inevitable.
+At least the initial energy cannot be produced properly without big enough parameter.
+
+(example)
+
+
+### Finding proper `delta-r` and `delta-t` is a MUST.
+
+For example, when you want to build a state with high principle quantum number, you need to reduce each grid spacing `delta` to get a satisfied accuracy.
+
+(example)
+
+
