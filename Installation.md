@@ -8,7 +8,7 @@ git clone https://github.com/jam31118/rigged-qprop.git
 export QPROP_HOME=$HOME/rigged-qprop
 export QPROP_DEP_DIR=$QPROP_HOME
 
-bash $QPROP_HOME/prereq/install.sh
+bash $QPROP_HOME/src/prereq/install.sh
 cd $QPROP_HOME/src/main && make
 ```
 
