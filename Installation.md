@@ -144,7 +144,7 @@ make
 # Getting PPP support
 From [ppp-supported version of rigged-qprop](https://github.com/jam31118/rigged-qprop/commit/25d0791dc8cfe57f283dae5ccb81be4bf2d4ee90), it is possible to use paralleled post propagation routine, which boosts the propagation especially targeted for t-SURFF calculation.
 
-In order to compile PPP, an additional library is required. Please follow the following steps for a moment. This will be replaced by [a set of automation tool](#https://github.com/jam31118/rigged-qprop/issues/85) such as `autoconf`.
+In order to compile PPP, an additional library is required. Please follow the following steps for a moment. This will be replaced by [a set of automation tool](https://github.com/jam31118/rigged-qprop/issues/85) such as `autoconf`.
 
 ``` bash
 # Get code for `matrix` library
