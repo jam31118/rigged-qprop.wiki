@@ -47,3 +47,10 @@ For example, when you want to build a state with high principle quantum number, 
 (example)
 
 
+### `expansion-scheme`
+
+Compare both the number of angles of momentum evaluation points in k-space, i.e. `num-theta-surff` and `num-phi-surff` and the number of radial functions, i.e. `ell-grid-size` for linearly polarized case and `ell-grid-size` * `ell-grid-size` for elliptically polarized case.
+
+If the former is larger than the former (not in numerically exact sense; but there seems to exist tendency), use `expansion-scheme = 1`, otherwise, use `expansion-scheme = 2`
+
+
