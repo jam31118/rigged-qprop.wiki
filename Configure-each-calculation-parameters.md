@@ -56,3 +56,5 @@ If the former is larger than the former (not in numerically exact sense; but the
 If you want to get nice resolution in photoelectron momentum spectra with reasonable number of radial functions, it is recommended to use `expansion-scheme = 2`, which is less sensitive to the number of angles of momentum evaluation points in k-space, in terms of the computation time.
 
 
+### Determining `delta-r` in terms of GPU computing performance
+In order to get better performance, the number of radial grid points should be a power of 2. `delta-r` should be adjusted to achieve this condition.
