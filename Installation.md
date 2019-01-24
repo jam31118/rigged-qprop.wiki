@@ -102,6 +102,28 @@ Also, in order to prevent error during compile time and/or run time,
 
 it is recommended to [set `$LD_LIBRARY_PATH` environment variable](#library_file-not-found).
 
+
+## For python support
+In order to use python support e.g. using helper scripts written in python, there are several requirements.
+
+### Required packages
+- `matplotlib`
+- `numpy`
+- `scipy`
+- `qprop`
+
+all of these packages can be installed from official python repository `PyPI`, by entering: 
+
+``` bash
+pip install matplotlib numpy scipy qprop
+```
+
+User may have several options:
+
+1. Use system-default python with all above-mentioned packages
+2. Set environment variable `QPROP_PY_VENV_ACTIVATE_SCRIPT`
+
+
 # Install Dependency
 QPROP requires several other libraries to work properly.
 
