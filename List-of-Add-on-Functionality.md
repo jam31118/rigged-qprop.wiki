@@ -12,7 +12,8 @@ Use `initial-n` parameter in `initial.param` to specify a principle quantum numb
 - present examples
 
 ## Automatic search for effective potential parameter
-(explanation on `find_zero.py` script etc.)
+
+See [[Using effective potential for single active electron approximation]] for detailed usage.
 
 ## (Explain Other added parameters)
 
@@ -36,6 +37,15 @@ start-time-index long VALUE   # index of first timestep
 num-time-index long VALUE   # number of timesteps to be propagated at this run
 ```
 and these parameters should reside in `parameter.param` file.
+
+
+## Paralleled Post Propagation
+
+### Using CPU-only MPI
+(to be explained)
+
+### Using single GPU
+(to be explained)
 
 
 ## To be developed
