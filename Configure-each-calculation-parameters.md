@@ -27,6 +27,14 @@ Estimating `ell-grid-size` in linear case and find tune in  elliptical cases can
 
 (Add examples)
 
+### Plot dissipation rate per lm may indicates the validity of `ell-grid-size`
+
+Let's see an example for the dissipation rate for each lm-basis vector along time.
+The calculation was performed for two-color counter-rotating pulse.
+
+(image 'dissipation-rate-per-lm-along-time-for-home-ell-32-m--1-pmin-0.1-blue-2.0e13-R-300-deltar-0.025-seems-good')
+
+
 ### Grid points beyond `R-tsurff`
 Especially for strong field, the absorbing potential (the imaginary potential), shouldn't absorb the state function during the field is on. Thus, checking convergence of photoelectric spectra with respect to the number of grid points beyond `R-tsurff` and before the imaginary potential starts is crucial.
 
