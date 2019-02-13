@@ -2,24 +2,25 @@
 
 After [installing git][git-install-ref] and [build tools](#install-build-tools),
 ``` bash
-cd $HOME
-git clone https://github.com/jam31118/rigged-qprop.git
+git clone https://github.com/jam31118/rigged-qprop
 
-export QPROP_HOME=$HOME/rigged-qprop
-export QPROP_DEP_DIR=$QPROP_HOME
+cd rigged-qprop
+export QPROP_HOME=$(pwd)
+export QPROP_DEP_DIR=$QPROP_HOME/dep
 
-bash $QPROP_HOME/src/prereq/install.sh
-cd $QPROP_HOME/src/main && make
+bash ./src/prereq/install.sh
+bash ./src/prereq/download.sh
+
+make -C ./src/main
 ```
 
 In order to automatically set environment variables whenever you log in,
-
 you might want to add something in a shell init file.
 
 For example, the following may work for bash user:
 ``` shell
-echo "export QPROP_HOME=$HOME/rigged-qprop" >> ~/.bashrc
-echo "export QPROP_DEP_DIR=$QPROP_HOME" >> ~/.bashrc
+echo "export QPROP_HOME=$QPROP_HOME" >> ~/.bashrc
+echo "export QPROP_DEP_DIR=$QPROP_DEP_DIR" >> ~/.bashrc
 ```
 
 Instructions below are a bit more detailed explanation with examples.
@@ -178,6 +179,10 @@ make -C $QPROP_HOME/src/main
 ```
 If it is done successfully, the binary file `ppp` will be generated under `$QPROP_HOME/bin`.
 
+The above procedure can be done automatically by running:
+``` bash
+bash $QPROP_HOME/src/prereq/download.sh
+```
 
 
 # Troubleshooting
