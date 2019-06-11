@@ -26,3 +26,5 @@ Hope it works.
 [[Parameter API|(dev) Parameter Dictionary]]
 
 [qprop-website]: http://qprop.de
+
+[[some tips]]
